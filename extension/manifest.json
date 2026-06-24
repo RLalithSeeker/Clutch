@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Last-Minute Life Saver",
+  "version": "1.0",
+  "description": "Proactive task reminders and motivation based on your Clutch dashboard.",
+  "permissions": [
+    "alarms",
+    "notifications",
+    "storage"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://localhost:3000/*", 
+        "http://127.0.0.1:3000/*",
+        "*://*.youtube.com/*",
+        "*://*.reddit.com/*",
+        "*://*.twitter.com/*",
+        "*://*.instagram.com/*"
+      ],
+      "js": ["content.js"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Life Saver"
+  }
+}

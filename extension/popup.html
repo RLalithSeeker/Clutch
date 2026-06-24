@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Life Saver</title>
+  <style>
+    body {
+      width: 320px;
+      margin: 0;
+      padding: 16px;
+      font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+    }
+    h1 {
+      font-size: 18px;
+      margin: 0 0 16px 0;
+      font-weight: 700;
+      color: #020617;
+      text-align: center;
+      border-bottom: 2px solid #e2e8f0;
+      padding-bottom: 8px;
+    }
+    .task-card {
+      background: white;
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+      margin-bottom: 12px;
+    }
+    .task-title {
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 8px;
+      word-wrap: break-word;
+    }
+    .task-time {
+      font-size: 14px;
+      font-weight: 500;
+      color: #ef4444;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+    .help-btn {
+      width: 100%;
+      background-color: #020617;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      padding: 10px;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+      transition: background-color 0.2s;
+    }
+    .help-btn:hover {
+      background-color: #1e293b;
+    }
+    .help-btn:disabled {
+      background-color: #94a3b8;
+      cursor: not-allowed;
+    }
+    .draft-container {
+      margin-top: 12px;
+      display: none;
+    }
+    .draft-content {
+      background: #f1f5f9;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 12px;
+      font-size: 13px;
+      color: #334155;
+      white-space: pre-wrap;
+      word-wrap: break-word;
+      max-height: 200px;
+      overflow-y: auto;
+    }
+    .copy-btn {
+      width: 100%;
+      margin-top: 8px;
+      background-color: #f1f5f9;
+      color: #0f172a;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 6px;
+      font-weight: 500;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    .copy-btn:hover {
+      background-color: #e2e8f0;
+    }
+    .motivation {
+      font-style: italic;
+      color: #64748b;
+      font-size: 13px;
+      text-align: center;
+      margin-top: 16px;
+    }
+    .empty-state {
+      text-align: center;
+      color: #64748b;
+      padding: 24px 0;
+    }
+  </style>
+</head>
+<body>
+  <h1>Life Saver</h1>
+  <div id="content">
+    <div class="empty-state">Loading tasks...</div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
